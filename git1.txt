@@ -1,0 +1,4 @@
+he LF/CRLF warning is not the main problem. Your git add . failed because you have Git repositories inside your main Git repository:
+
+class0/ → embedded Git repository
+class2/ → Git repository with no commit checked out
